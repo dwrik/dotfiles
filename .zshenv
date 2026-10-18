@@ -12,6 +12,3 @@ export VISUAL="nvim"
 export EDITOR="nvim"
 export PAGER="less"
 export TERMINAL="wezterm"
-
-# source rust binaries
-. "$HOME/.cargo/env"
