@@ -1,6 +1,11 @@
-# laptop setup (mac)4
+
+# macbook setup
 
 instructions to setup a new macbook
+
+## dotfiles
+
+- [ ] clone [dotfiles](https://github.com/dwrik/dotfiles)
 
 ## adblocker
 
@@ -14,16 +19,12 @@ instructions to setup a new macbook
 
 ## general settings
 - [ ] turn keyboard brightness all the way down
-- [ ] increase key repeat rate
+- [ ] increase key repeat rate & decrease delay (set both sliders to max)
 - [ ] enable natural scrolling
-- [ ] auto hide the dock
 - [ ] clean up the dock
 ```
 finder, browser, terminal, ide, slack, zoom, spotify | downloads, trash
 ```
-- [ ] disable suggested and recent apps in dock
-- [ ] enable natural scrolling just for logitech mouse (logi options setup)
-- [ ] install monitorcontrol (brightness + sound)
 
 ## keymaps
 
@@ -61,13 +62,14 @@ defaults write com.jetbrains.intellij ApplePressAndHoldEnabled -bool false
 ## packages
 
 ```bash
-brew install iterm2 amethyst aria2 bat fzf koekeishiya/formulae/skhd logi-options+ monitorcontrol neofetch neovim powerlevel10k ripgrep spotify tree vlc wezterm@nightly yazi zsh-completions zsh-syntax-highlighting sdkman
+brew install iterm2 amethyst aria2 bat fzf koekeishiya/formulae/skhd logi-options+ monitorcontrol fastfetch neovim powerlevel10k ripgrep tree vlc yazi zsh-completions zsh-syntax-highlighting bash font-jetbrains-mono-nerd-font
 ```
-
-- [ ] skhd --start-service
 - [ ] grant full disk access to iterm2
+- [ ] skhd --start-service
 - [ ] install java using sdkman
-
+```bash
+curl -s "https://get.sdkman.io" | bash
+```
 ## mouse
 
 - [ ] setup logi-options+ to use natural scrolling for mouse
@@ -78,10 +80,6 @@ brew install iterm2 amethyst aria2 bat fzf koekeishiya/formulae/skhd logi-option
 git config --global user.name "Wrik Das"
 git config --global user.email wrikdas22@gmail.com
 ```
-
-## dotfiles
-
-- [ ] clone [dotfiles](https://github.com/dwrik/dotfiles)
 
 ## file manager
 
