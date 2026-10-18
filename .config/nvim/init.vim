@@ -14,6 +14,9 @@ call plug#begin()
 Plug 'nvim-lua/plenary.nvim'                        " File Tree, Todo
 Plug 'MunifTanjim/nui.nvim'                         " File Tree
 
+" Colors
+Plug 'catppuccin/nvim'                              " Catppuccin
+
 " UI Plugins
 Plug 'junegunn/fzf', { 'do': { -> fzf#install() } } " Fuzzy Finder FZF
 Plug 'junegunn/fzf.vim'                             " FZF Vim Options
@@ -22,7 +25,6 @@ Plug 'akinsho/bufferline.nvim'                      " Buffer Bar
 Plug 'nvim-tree/nvim-web-devicons'                  " Glyphs
 Plug 'nvim-neo-tree/neo-tree.nvim'                  " File Tree
 Plug 'folke/todo-comments.nvim'                     " Todo Highlights
-Plug 'folke/which-key.nvim'                         " Keybindings Help
 
 " Code Plugins
 Plug 'tpope/vim-commentary'                         " Comments
@@ -51,9 +53,16 @@ call plug#end()
 " Both: wildcharm, retrobox, lunaperche
 
 set termguicolors
-set background=dark
-colorscheme default
-let lightline_colorscheme = 'PaperColor'
+lua << EOF
+require("catppuccin").setup({
+    flavour = "auto", -- latte, frappe, macchiato, mocha
+    background = { -- :h background
+        light = "latte",
+        dark = "frappe",
+    },
+})
+EOF
+colorscheme catppuccin-nvim " catppuccin-latte, catppuccin-frappe, catppuccin-macchiato, catppuccin-mocha
 
 " ========================
 " General Settings
@@ -229,7 +238,7 @@ EOF
 lua << EOF
 require('lualine').setup {
     options = {
-        theme = 'PaperColor',
+        theme = 'auto',
         component_separators = { left = '', right = '' },
         section_separators = { left = '', right = '' },
         disabled_filetypes = { 'neo-tree', 'gitsigns-blame' },
