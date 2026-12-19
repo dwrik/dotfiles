@@ -20,7 +20,7 @@ mod2:
   - option
   - shift
 
-mod4:
+mod3:
   - option
   - control
 
@@ -31,24 +31,24 @@ mod4:
 # a separate mod is used for easier
 # rebinding of conflicting bindings
 
-mod3:
+mod9:
   - option
   - shift
   - control
 
 # wide layout
 focus-screen-1:
-  mod: mod3
+  mod: mod9
   key: w
 
 # throw left
 swap-screen-ccw:
-  mod: mod3
+  mod: mod9
   key: k
 
 # throw right
 swap-screen-cw:
-  mod: mod3
+  mod: mod9
   key: j
 
 ######################
@@ -82,6 +82,10 @@ display-current-layout:
   mod: mod1
   key: i
 
+cycle-layout:
+  mod: mod9
+  key: space
+
 ##################
 # focus bindings #
 ##################
@@ -95,11 +99,11 @@ focus-cw:
   key: j
 
 focus-screen-ccw:
-  mod: mod4
+  mod: mod3
   key: k
 
 focus-screen-cw:
-  mod: mod4
+  mod: mod3
   key: j
 
 ##############################
@@ -135,7 +139,7 @@ throw-space-right:
   key: l
 
 toggle-float:
-  mod: mod2
+  mod: mod3
   key: space
 
 ######################
@@ -155,7 +159,7 @@ relaunch-amethyst:
 #################
 
 window-margins: true
-window-margin-size: 35
+window-margin-size: 15
 new-windows-to-main: true
 
 screen-padding-top: 0
